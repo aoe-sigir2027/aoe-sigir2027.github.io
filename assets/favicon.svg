@@ -1,6 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="20" fill="#dff4eb"/>
-  <circle cx="32" cy="32" r="21" fill="none" stroke="#248675" stroke-width="3"/>
-  <circle cx="32" cy="32" r="12" fill="none" stroke="#4e91bd" stroke-width="3"/>
-  <circle cx="32" cy="32" r="4" fill="#dd7d58"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AOE">
+  <circle cx="32" cy="32" r="31" fill="#faf4e9"/>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#d49b58" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="25.8" fill="none" stroke="#bb6752" stroke-width="3.1"/>
+  <circle cx="32" cy="32" r="21.5" fill="#7b1c36"/>
+  <g fill="#fff6de" fill-rule="evenodd">
+    <path d="M13.7 38.4 18.1 25h3.6l4.5 13.4H23l-.9-3.1h-4.4l-.9 3.1zm4.8-5.8h2.9L20 27.8z"/>
+    <path d="M32.8 24.8c4 0 6.2 2.7 6.2 7s-2.2 6.9-6.2 6.9-6.2-2.6-6.2-6.9 2.2-7 6.2-7zm0 2.9c-2 0-3 1.5-3 4.1s1 4.1 3 4.1 3-1.5 3-4.1-1-4.1-3-4.1z"/>
+    <path d="M40.7 25h9v2.8h-5.9v2.4H49v2.7h-5.2v2.7h6.1v2.8h-9.2z"/>
+  </g>
 </svg>

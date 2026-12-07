@@ -11,3 +11,8 @@ Public profile-photo source added 2026-11-24:
 - Qilin Qi (Amazon Prime Video): https://genai4streamingmedia-workshop.github.io/wsdm/keynotes.html
   Original image: https://genai4streamingmedia-workshop.github.io/wsdm/static/images/qilinqi2.jpeg
   Converted to a square local WebP portrait without upscaling.
+
+San Pedro Square Market illustration reference:
+- Karthik Vadlamani, "San Pedro Square Market building with neon sign at dusk", https://unsplash.com/photos/san-pedro-square-market-building-with-neon-sign-at-dusk-NCo8mVJ8eUQ
+- Unsplash License, https://unsplash.com/license
+- The homepage uses an original SVG drawing. The photograph was used as a visual reference.

@@ -4,15 +4,15 @@ Website for the Workshop on Agent-in-the-Loop Optimization for E-commerce AI Sys
 
 ## Content source
 
-Workshop content is synchronized with `../paper/main-sigir2027.tex` and its `aoe@sigir2027/Section/` inputs as of November 24, 2026, paper commit `e05cf01`.
+The research scope, submission requirements, and program are based on `../paper/main-sigir2027.tex` and its `aoe@sigir2027/Section/` inputs at proposal commit `3497c68`.
 
-The invited-speaker pages list Chao Huang (The University of Hong Kong) and Qilin Qi (Amazon), without participation-status or duration badges. Chao Huang's expanded biography draws on his HKU Institute of Data Science profile. Qilin Qi's portrait comes from the WSDM 2026 GenAI4SM keynote page, with the source recorded in `assets/photo-sources.txt`. The eight-session afternoon agenda matches the proposal, without the earlier lightning introductions, small-group discussions, or plenary synthesis. All submission types remain 4–8 pages excluding references, with double-blind review.
+The invited-speaker pages list Chao Huang (The University of Hong Kong) and Qilin Qi (Amazon). Their professional titles follow the linked institutional profiles. Portrait attribution is recorded in `assets/photo-sources.txt`. The eight-session afternoon agenda follows the proposal. All submission types use 4–8 pages excluding references and double-blind review.
 
 The separate `../website/` checkout is the archived WSDM website and is not the deployment source for this SIGIR site.
 
 ## Status and dates
 
-The workshop day is July 23, 2027, following the official [SIGIR 2027 schedule](https://sigir2027.org/). Paper submission April 17 and author notification May 21 are unchanged from the proposal source. Public pages omit proposal-stage notices and date qualifiers at the organizers' request. Paper deadlines are AoE, and program times are local to San Jose (PDT, UTC−7).
+The workshop day is July 23, 2027, following the official [SIGIR 2027 workshop schedule](https://sigir2027.org/pages/submit-workshops.html). The AOE proposal gives April 17 for paper submissions and May 21 for author notification. Paper deadlines use AoE. Program times are local to San Jose (PDT, UTC−7).
 
 See `../paper/README.md` for the separate proposal timeline and outstanding proposal requirements. [SIGIR 2027](https://sigir2027.org/) lists San Jose, California, USA as the host city.
 
@@ -32,4 +32,4 @@ Site URL: https://aoe-sigir2027.github.io/
 
 Publication configuration: public repository, with GitHub Pages serving `main` from the repository root. The site is static; `.nojekyll` disables unnecessary Jekyll processing. The program matches the proposal, and all submission types use 4–8 pages excluding references.
 
-Existing portraits and historical photo attribution are retained in `assets/photo-sources.txt`. The Hong Kong hero image has been replaced with a neutral CSS gradient for the venue change.
+The homepage uses an animated SVG of San Pedro Square Market to illustrate the Interaction Loop, System Optimization Loop, and Agent–Environment Loop. The research tabs link to RecBot, NOVA, and RecoWorld, examples cited in the SIGIR proposal. Each tab lets readers explore the mechanism described in its source paper. The homepage award seal links to the selection criteria in the call for papers. See `assets/photo-sources.txt` for the visual reference and `assets/font-license.txt` for the site fonts.

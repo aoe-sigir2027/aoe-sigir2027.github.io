@@ -1,90 +1,105 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Call for papers for AOE@SIGIR 2027, the Workshop on Agent-in-the-Loop Optimization for E-commerce AI Systems.">
-  <title>Call for Papers · AOE@SIGIR 2027</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/style.css?v=20261023-1">
+  <title>Call for Papers at AOE 2027</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=aoe-rings">
+  <link rel="stylesheet" href="assets/style.css?v=aoe-rings-20261207">
+  <script src="assets/site.js?v=market-proof-20261207" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="container header-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">AOE</span><span class="brand-copy">AOE@SIGIR 2027<small>San Jose · July 2027</small></span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="cfp.html" aria-current="page">Call for Papers</a><a href="program.html">Program</a><a href="keynotes.html">Keynotes</a><a href="committee.html">Committee</a></nav>
-  </div></header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="AOE at SIGIR 2027 home">
+        <img class="brand-mark" src="assets/favicon.svg?v=aoe-rings" width="42" height="42" alt="">
+        <span>AOE<span class="brand-edition"> at SIGIR 2027</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="cfp.html" aria-current="page">Call for Papers</a>
+        <a href="program.html">Program</a>
+        <a href="keynotes.html">Keynotes</a>
+        <a href="papers.html">Accepted Papers</a>
+        <a href="committee.html">Committee</a>
+      </nav>
+    </div>
+  </header>
 
   <main id="main">
-    <section class="page-hero"><div class="container page-hero-inner"><h1>Call for Papers</h1><p>Submissions on agents, e-commerce AI systems, interactive environments, datasets, benchmarks, and evaluation.</p></div></section>
+    <section class="page-hero"><div class="container page-hero-inner"><h1>Call for Papers</h1><p>We invite research, system, position, and demo papers on how agents built on large language models (LLMs) participate in the optimization of e-commerce AI systems. Industrial case studies, reproducible resources, and negative results are welcome.</p></div></section>
 
     <section class="section"><div class="container page-grid">
-      <article class="prose">
-        <h2>About the workshop</h2>
-        <p>AOE studies the shift from human-managed to agent-mediated optimization of e-commerce AI systems. Agents personalize assistance and proactively support consumers and businesses, improve models and pipelines, and reshape the environments and evidence used for future optimization.</p>
-        <p>We invite empirical, theoretical, systems, benchmark, dataset, and position work that advances shared abstractions, evaluation protocols, infrastructure, and design principles for systems that improve through agents while preserving human direction, empirical validity, and operational accountability.</p>
-
-        <h2>Topics of interest</h2>
-        <h3>Interaction Loop — agents working with e-commerce participants</h3>
-        <ul>
-          <li>Shopping, product-search, recommendation, comparison, negotiation, and decision-making agents.</li>
-          <li>Merchant, advertiser, campaign-management, creator, customer-service, and operations agents.</li>
-          <li>Goal and preference elicitation under ambiguous, sparse, conflicting, or changing feedback.</li>
-          <li>Personalized memory, profile construction, provenance, editing, deletion, and privacy.</li>
-          <li>Proactive assistance, tool use, planning, mixed-initiative interaction, and delegation under human supervision.</li>
-          <li>Multi-agent coordination, trust, explanations, consent, and mechanisms for human review and override.</li>
-        </ul>
-
-        <h3>System Optimization Loop — agents improving e-commerce AI systems</h3>
-        <ul>
-          <li>Auto-research: problem discovery, hypothesis generation, literature and code understanding, and experiment design.</li>
-          <li>Search, recommendation, and advertising harnesses connecting agents to data, code, training, evaluation, deployment, and monitoring tools.</li>
-          <li>Automated feature engineering, architecture search, bidding, budget pacing, campaign and policy optimization, debugging, and root-cause analysis.</li>
-          <li>Persistent research memory, experience replay, skill libraries, and transfer across tasks or domains.</li>
-          <li>Self-reflection, self-correction, self-evolution, and continual improvement under resource constraints.</li>
-          <li>Verification, reproducibility, rollback, attribution, audit trails, human approval gates, and safe exploration.</li>
-        </ul>
-
-        <h3>Agent–Environment Loop — stateful environments for learning and evaluation</h3>
-        <ul>
-          <li>Sandboxed environments with executable search, recommendation, advertising, auction, transaction, and customer-service tools.</li>
-          <li>Simulation of diverse users, merchants, creators, and marketplaces, along with language world models and digital twins.</li>
-          <li>Stateful catalogs, inventory, pricing, promotion, ad auctions, bids, budgets, organic and sponsored exposure, orders, fulfillment, returns, and platform policies.</li>
-          <li>Simulator calibration, behavioral fidelity, reproducibility, controllability, and sim-to-real validation.</li>
-          <li>Counterfactual interventions, rare-event generation, stress testing, and safe exploration.</li>
-          <li>Long-horizon behavior, multi-stakeholder value, robustness, fairness, privacy, manipulation, and reward hacking.</li>
-        </ul>
-
-        <h2>Submission categories</h2>
-        <div class="format-grid">
-          <div class="format-card"><span>4–8 pages</span><h3>Research / System Papers</h3><p>New methods, deployed systems, empirical studies, datasets, benchmarks, evaluation protocols, and well-grounded negative results.</p></div>
-          <div class="format-card"><span>4–8 pages</span><h3>Position / Demo Papers</h3><p>Forward-looking perspectives, research agendas, work-in-progress systems, and demonstration contributions.</p></div>
-        </div>
-        <p>Page limits exclude references. Submissions should use the <strong>ACM sigconf format</strong>. Reviewing will be <strong>double-blind</strong>, with a rigorous conflict-of-interest process.</p>
-        <div class="award-note"><span aria-hidden="true">★</span><div><strong>Best Paper Award</strong><p>An outstanding accepted contribution will receive the AOE@SIGIR 2027 Best Paper Award. Selection details will be announced with the final program.</p></div></div>
-        <div class="notice"><strong>In-person participation:</strong> at least one author of each accepted paper must register, attend, and present in San Jose. Remote presentations will not be supported.</div>
-
-        <h2>Review Process</h2>
-        <p>Each submission will receive at least two non-conflicted reviews assessing relevance, methodological soundness, clarity, and potential value to the workshop discussion. Organizer submissions will be handled by an independent, non-conflicted chair and reviewers. Talk selection will balance quality and complementary perspectives.</p>
-        <p>Authors should state the optimized component, permitted agent actions, feedback source, and supporting evidence. Empirical studies should report baselines and resource budgets. Simulation studies should explain calibration and transfer limitations.</p>
-
-        <h2>Submission</h2>
-        <p>Paper template: <a href="https://www.acm.org/publications/proceedings-template" rel="noopener" target="_blank">ACM official proceedings template</a>. Please use the <code>sigconf</code> format.</p>
-        <p>The submission portal and camera-ready instructions will be announced here. All paper deadlines are at <strong>11:59pm Anywhere on Earth (AoE)</strong>.</p>
-      </article>
-      <aside class="side-card" aria-label="Important dates">
-        <h2>Important dates</h2><dl>
-          <dt>Submission deadline</dt><dd>April 17, 2027</dd>
-          <dt>Author notification</dt><dd>May 21, 2027</dd>
-          <dt>Workshop</dt><dd>July 23, 2027<br>San Jose, California, USA</dd>
+      <aside class="side-card" aria-labelledby="cfp-dates">
+        <h2 id="cfp-dates">Important dates</h2>
+        <dl>
+          <div><dt>Submission deadline</dt><dd><time datetime="2027-04-17">April 17, 2027</time></dd></div>
+          <div><dt>Author notification</dt><dd><time datetime="2027-05-21">May 21, 2027</time></dd></div>
+          <div><dt>Workshop</dt><dd><time datetime="2027-07-23">July 23, 2027</time><br>San Jose, California, USA</dd></div>
         </dl>
-        <p class="portal-status">Submission portal will be announced here.</p>
+        <nav class="cfp-links" aria-label="On this page">
+          <a href="#submission">Submission instructions</a>
+          <a href="#topics">Topics of interest</a>
+          <a href="#review">Review and selection</a>
+          <a href="#best-paper">Best Paper Award</a>
+        </nav>
       </aside>
+      <article class="prose">
+        <h2 id="submission">Submission instructions</h2>
+        <p>Submit <strong>4–8 pages excluding references</strong> in <a href="https://www.acm.org/publications/proceedings-template">ACM <code>sigconf</code> format</a>. Review is <strong>double-blind</strong>. The deadline is <strong><time datetime="2027-04-17">April 17, 2027</time>, at 11:59 p.m. Anywhere on Earth (AoE)</strong>.</p>
+        <p><a href="https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-sig-proceedings-template/bmvfhcdnxfty">ACM’s official LaTeX template on Overleaf</a></p>
+        <p>The submission portal and camera-ready instructions will be posted on this page.</p>
+        <div class="format-grid">
+          <div class="format-card"><h3>Research and system papers</h3><p>New methods, deployed systems, empirical studies, datasets, benchmarks, evaluation protocols, and well-grounded negative results.</p></div>
+          <div class="format-card"><h3>Position and demo papers</h3><p>Research agendas, well-motivated perspectives, work-in-progress systems, and demonstrations.</p></div>
+        </div>
+        <p>At least one author of each accepted paper must register and present in person in San Jose.</p>
+
+        <h2 id="topics">Topics of interest</h2>
+        <p>Papers may address one loop or study how several interact. Memory, skill learning, planning, evaluation, and safety are relevant across all three.</p>
+        <h3 id="interaction-loop">Interaction Loop</h3>
+        <p>This theme studies how LLM agents learn the goals of shoppers, merchants, and advertisers through interaction. It covers how agents remember preferences, ask for clarification, and use tools within the authority a participant grants.</p>
+        <dl class="scope-topics">
+          <div><dt>People and tasks</dt><dd>Shopping agents help people search, compare products, and negotiate. Merchant and advertiser agents manage campaigns, create content, and handle service requests.</dd></div>
+          <div><dt>Preferences and memory</dt><dd>How can an agent learn from sparse or conflicting feedback? We welcome work on preference elicitation and on how people inspect, correct, or delete what an agent remembers.</dd></div>
+          <div><dt>Delegation and consent</dt><dd>When can an agent take the initiative, use a tool, or coordinate with another agent? Topics include planning, explanations, trust, and human review or override.</dd></div>
+        </dl>
+
+        <h3 id="system-optimization-loop">System Optimization Loop</h3>
+        <p>LLM agents can inspect data and code, propose a change to a search, recommendation, or advertising system, and run an experiment to test it. This theme asks how teams can reproduce the result and decide whether to deploy or roll back the change.</p>
+        <dl class="scope-topics">
+          <div><dt>Experiments and infrastructure</dt><dd>Research agents need access to data, code, and tools to turn a hypothesis into an experiment. Relevant tasks include feature engineering, architecture search, bidding, budget pacing, and diagnosing failures.</dd></div>
+          <div><dt>Learning across experiments</dt><dd>How can an agent use research memory, experience replay, or a library of skills to correct mistakes and adapt to a new task within a fixed budget?</dd></div>
+          <div><dt>Verification and deployment</dt><dd>We welcome methods for reproducing an experiment, tracing a change to the agent that made it, monitoring a rollout, and deciding when human review or rollback is needed.</dd></div>
+        </dl>
+
+        <h3 id="agent-environment-loop">Agent–Environment Loop</h3>
+        <p>An LLM agent can act through marketplace tools and observe the outcome before deciding what to do next. This theme studies how well sandboxes and world models capture the effects of those actions on shoppers, merchants, and the platform.</p>
+        <dl class="scope-topics">
+          <div><dt>Market dynamics</dt><dd>Sandboxes, language world models, and digital twins can represent shoppers, creators, and merchants. Executable tools let agents change prices, bids, inventory, exposure, or orders and observe what follows.</dd></div>
+          <div><dt>Validity of a simulation</dt><dd>Which behaviors does a simulator reproduce? Topics include calibration against observed behavior, repeatable counterfactual experiments, safe exploration, and the transfer of results to production.</dd></div>
+          <div><dt>Longer-term outcomes</dt><dd>We invite studies of how policies affect shoppers, merchants, and platforms over time, including fairness, privacy, manipulation, reward hacking, and robustness to rare events.</dd></div>
+        </dl>
+
+        <h2 id="review">Review and selection</h2>
+        <p>At least two reviewers with no conflict of interest will read each paper. They will consider its relevance, methods, clarity, and the discussion it could open at the workshop. An independent chair assigns organizer submissions to reviewers with no conflicts. We select talks for their quality and the range of perspectives they bring.</p>
+        <p>Tell reviewers what the agent optimizes, what it is allowed to do, what feedback it receives, and what evidence supports your claims. For empirical studies, report baselines and resource budgets. For simulations, explain how you calibrated the environment and where its predictions may break down in practice.</p>
+        <aside class="award-feature award-paper" id="best-paper" aria-labelledby="award-title">
+          <img src="assets/paper-seal.svg" width="76" height="76" alt="">
+          <div><h3 id="award-title">Best Paper Award</h3><p>The award recognizes an accepted paper for the rigor of its methods, its relevance to the workshop, and the care taken to make its research reproducible.</p></div>
+        </aside>
+      </article>
     </div></section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><p><strong>AOE@SIGIR 2027</strong><br>Agent-in-the-Loop Optimization for E-commerce AI Systems</p></div></footer>
-  <script src="assets/site.js?v=20261023-1"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>AOE at SIGIR 2027</strong><br>Agent-in-the-Loop Optimization for E-commerce AI Systems</p>
+      <p>July 23, 2027 in San Jose, California<br><a href="https://sigir2027.org/">SIGIR 2027 conference website</a></p>
+    </div>
+  </footer>
 </body>
 </html>
