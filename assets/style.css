@@ -415,21 +415,10 @@ a.award-feature:hover img { filter: brightness(1.1) drop-shadow(1px 3px 2px #140
 .pickup-beam { opacity: 0; transition: opacity .7s ease; }
 .market-scene[data-playing]:not([data-daylight]) .pickup-beam { opacity: .85; }
 
-.dispatch-packet {
-  offset-path: url("#dispatch-route");
-  offset-anchor: 0 0;
-  offset-rotate: 0deg;
-  offset-distance: 0%;
-  visibility: hidden;
-  transition: offset-distance .76s cubic-bezier(.25, .67, .18, 1);
-}
-
-.dispatch-packet rect { fill: var(--loop-accent, var(--signal)); }
+.dispatch-packet { visibility: hidden; pointer-events: none; }
+.dispatch-packet .packet-sheet { fill: var(--loop-accent, var(--signal)); }
 .dispatch-packet path { stroke: #28202b; stroke-width: 1.4; stroke-linecap: round; }
 .market-scene[data-active-stop] .dispatch-packet { visibility: visible; }
-.market-scene[data-active-stop="optimization"] .dispatch-packet { offset-distance: 22.9%; }
-.market-scene[data-active-stop="environment"] .dispatch-packet { offset-distance: 53.3%; }
-.market-scene[data-return] .dispatch-packet { offset-distance: 100%; }
 
 .market-hotspots {
   position: absolute;
@@ -452,14 +441,11 @@ a.award-feature:hover img { filter: brightness(1.1) drop-shadow(1px 3px 2px #140
   background: #242031;
   color: var(--loop-accent);
   box-shadow: 0 0 0 4px #24203188;
-  transition: background-color .2s, color .2s, box-shadow .3s, scale .24s;
+  transition: background-color .2s, color .2s, box-shadow .3s, transform .24s;
   cursor: pointer;
   pointer-events: auto;
 }
 
-.market-stop[data-stop="interaction"] { --stop-x: 19.5%; --stop-y: 62%; }
-.market-stop[data-stop="optimization"] { --stop-x: 39.75%; --stop-y: 63.3%; }
-.market-stop[data-stop="environment"] { --stop-x: 76.6%; --stop-y: 65.9%; }
 
 .market-stop::after {
   position: absolute;
@@ -472,7 +458,7 @@ a.award-feature:hover img { filter: brightness(1.1) drop-shadow(1px 3px 2px #140
   background: var(--loop-accent);
   color: var(--night);
   box-shadow: 0 0 0 3px #242031b0, 0 0 21px -3px var(--loop-accent);
-  scale: 1.08;
+  transform: translate(-50%, -50%) scale(1.08);
 }
 
 .market-stop svg, .daylight-toggle svg {
